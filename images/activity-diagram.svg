@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="2040" viewBox="0 0 1300 2040" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">
+<defs>
+<marker id="open" viewBox="0 0 14 14" refX="13" refY="7" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><polyline points="1,1 13,7 1,13" fill="none" stroke="#1E1E1E" stroke-width="1.5"/></marker>
+<marker id="filled" viewBox="0 0 14 14" refX="13" refY="7" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><polygon points="1,1 13,7 1,13" fill="#1E1E1E"/></marker>
+<marker id="hollow" viewBox="0 0 20 20" refX="19" refY="10" markerWidth="20" markerHeight="20" markerUnits="userSpaceOnUse" orient="auto"><polygon points="1,1 19,10 1,19" fill="#FFFFFF" stroke="#1E1E1E" stroke-width="1.5"/></marker>
+</defs>
+<rect width="1300" height="2040" fill="#FFFFFF"/>
+<text x="60" y="70" font-size="28" font-weight="700" text-anchor="start" fill="#1E1E1E">Activity diagram</text>
+<text x="60" y="102" font-size="16" font-weight="400" text-anchor="start" fill="#757575">How filtering by username works, step by step, for both components</text>
+<circle cx="640" cy="160" r="14" fill="#1E1E1E"/>
+<rect x="500.0" y="210" width="280.0" height="64" rx="22" fill="#FFFFFF" stroke="#1E1E1E" stroke-width="1.5"/>
+<text x="640" y="247.0" font-size="15" font-weight="400" text-anchor="middle" fill="#1E1E1E">Tap the username filter</text>
+<rect x="500.0" y="320" width="280.0" height="64" rx="22" fill="#FFFFFF" stroke="#1E1E1E" stroke-width="1.5"/>
+<text x="640" y="357.0" font-size="15" font-weight="400" text-anchor="middle" fill="#1E1E1E">Move label to top of field</text>
+<polygon points="640,422 668,450 640,478 612,450" fill="#FFFFFF" stroke="#1E1E1E" stroke-width="1.5"/>
+<rect x="858.4" y="520" width="283.2" height="64" rx="22" fill="#FFFFFF" stroke="#1E1E1E" stroke-width="1.5"/>
+<text x="1000" y="557.0" font-size="15" font-weight="400" text-anchor="middle" fill="#1E1E1E">Show search history (max 10)</text>
+<rect x="860.0" y="630" width="280.0" height="64" rx="22" fill="#FFFFFF" stroke="#1E1E1E" stroke-width="1.5"/>
+<text x="1000" y="667.0" font-size="15" font-weight="400" text-anchor="middle" fill="#1E1E1E">Type 3+ characters</text>
+<rect x="841.6" y="740" width="316.8" height="64" rx="22" fill="#FFFFFF" stroke="#1E1E1E" stroke-width="1.5"/>
+<text x="1000" y="777.0" font-size="15" font-weight="400" text-anchor="middle" fill="#1E1E1E">Show 10 autocomplete suggestions</text>
+<rect x="850.0" y="850" width="300.0" height="64" rx="22" fill="#FFFFFF" stroke="#1E1E1E" stroke-width="1.5"/>
+<text x="1000" y="887.0" font-size="15" font-weight="400" text-anchor="middle" fill="#1E1E1E">Select bettor from suggestions</text>
+<rect x="140.0" y="680" width="280.0" height="64" rx="22" fill="#FFFFFF" stroke="#1E1E1E" stroke-width="1.5"/>
+<text x="280" y="717.0" font-size="15" font-weight="400" text-anchor="middle" fill="#1E1E1E">Type exact username</text>
+<polygon points="640,952 668,980 640,1008 612,980" fill="#FFFFFF" stroke="#1E1E1E" stroke-width="1.5"/>
+<rect x="500.0" y="1050" width="280.0" height="64" rx="22" fill="#FFFFFF" stroke="#1E1E1E" stroke-width="1.5"/>
+<text x="640" y="1087.0" font-size="15" font-weight="400" text-anchor="middle" fill="#1E1E1E">Validate username</text>
+<polygon points="640,1152 668,1180 640,1208 612,1180" fill="#FFFFFF" stroke="#1E1E1E" stroke-width="1.5"/>
+<rect x="140.0" y="1148" width="280.0" height="64" rx="22" fill="#FFFFFF" stroke="#1E1E1E" stroke-width="1.5"/>
+<text x="280" y="1185.0" font-size="15" font-weight="400" text-anchor="middle" fill="#1E1E1E">Show error or empty state</text>
+<circle cx="90.0" cy="1180" r="14" fill="#FFFFFF" stroke="#1E1E1E" stroke-width="2"/>
+<line x1="80.0" y1="1170" x2="100.0" y2="1190" stroke="#1E1E1E" stroke-width="2"/>
+<line x1="100.0" y1="1170" x2="80.0" y2="1190" stroke="#1E1E1E" stroke-width="2"/>
+<polygon points="640,1272 668,1300 640,1328 612,1300" fill="#FFFFFF" stroke="#1E1E1E" stroke-width="1.5"/>
+<rect x="140.0" y="1400" width="280.0" height="64" rx="22" fill="#FFFFFF" stroke="#1E1E1E" stroke-width="1.5"/>
+<text x="280" y="1437.0" font-size="15" font-weight="400" text-anchor="middle" fill="#1E1E1E">Apply filter for one bettor</text>
+<rect x="860.0" y="1400" width="280.0" height="64" rx="22" fill="#FFFFFF" stroke="#1E1E1E" stroke-width="1.5"/>
+<text x="1000" y="1437.0" font-size="15" font-weight="400" text-anchor="middle" fill="#1E1E1E">Add bettor as a chip</text>
+<polygon points="1000,1502 1028,1530 1000,1558 972,1530" fill="#FFFFFF" stroke="#1E1E1E" stroke-width="1.5"/>
+<rect x="860.0" y="1620" width="280.0" height="64" rx="22" fill="#FFFFFF" stroke="#1E1E1E" stroke-width="1.5"/>
+<text x="1000" y="1657.0" font-size="15" font-weight="400" text-anchor="middle" fill="#1E1E1E">Show limit error</text>
+<circle cx="1000" cy="1740" r="14" fill="#FFFFFF" stroke="#1E1E1E" stroke-width="2"/>
+<line x1="990" y1="1730" x2="1010" y2="1750" stroke="#1E1E1E" stroke-width="2"/>
+<line x1="1010" y1="1730" x2="990" y2="1750" stroke="#1E1E1E" stroke-width="2"/>
+<polygon points="640,1632 668,1660 640,1688 612,1660" fill="#FFFFFF" stroke="#1E1E1E" stroke-width="1.5"/>
+<rect x="443.8" y="1730" width="392.4" height="64" rx="22" fill="#FFFFFF" stroke="#1E1E1E" stroke-width="1.5"/>
+<text x="640" y="1767.0" font-size="15" font-weight="400" text-anchor="middle" fill="#1E1E1E">Load content from the section data source</text>
+<rect x="477.4" y="1840" width="325.2" height="64" rx="22" fill="#FFFFFF" stroke="#1E1E1E" stroke-width="1.5"/>
+<text x="640" y="1877.0" font-size="15" font-weight="400" text-anchor="middle" fill="#1E1E1E">Show active chip: name + N others</text>
+<circle cx="640" cy="1962" r="17" fill="#FFFFFF" stroke="#1E1E1E" stroke-width="2"/><circle cx="640" cy="1962" r="10" fill="#1E1E1E"/>
+<polyline points="640,174 640,210" fill="none" stroke="#1E1E1E" stroke-width="1.5" marker-end="url(#open)"/>
+<polyline points="640,274 640,320" fill="none" stroke="#1E1E1E" stroke-width="1.5" marker-end="url(#open)"/>
+<polyline points="640,384 640,422" fill="none" stroke="#1E1E1E" stroke-width="1.5" marker-end="url(#open)"/>
+<polyline points="668,450 1000,450 1000,520" fill="none" stroke="#1E1E1E" stroke-width="1.5" marker-end="url(#open)"/>
+<rect x="784.96" y="433" width="90.08000000000001" height="20" fill="#FFFFFF"/>
+<text x="830" y="446" font-size="13" font-weight="400" text-anchor="middle" fill="#1E1E1E">[logged in]</text>
+<polyline points="612,450 280,450 280,680" fill="none" stroke="#1E1E1E" stroke-width="1.5" marker-end="url(#open)"/>
+<rect x="401.32" y="433" width="97.36000000000001" height="20" fill="#FFFFFF"/>
+<text x="450" y="446" font-size="13" font-weight="400" text-anchor="middle" fill="#1E1E1E">[logged out]</text>
+<polyline points="1000,584 1000,630" fill="none" stroke="#1E1E1E" stroke-width="1.5" marker-end="url(#open)"/>
+<polyline points="1000,694 1000,740" fill="none" stroke="#1E1E1E" stroke-width="1.5" marker-end="url(#open)"/>
+<polyline points="1000,804 1000,850" fill="none" stroke="#1E1E1E" stroke-width="1.5" marker-end="url(#open)"/>
+<polyline points="1000,914 1000,980 668,980" fill="none" stroke="#1E1E1E" stroke-width="1.5" marker-end="url(#open)"/>
+<polyline points="280,744 280,980 612,980" fill="none" stroke="#1E1E1E" stroke-width="1.5" marker-end="url(#open)"/>
+<polyline points="640,1008 640,1050" fill="none" stroke="#1E1E1E" stroke-width="1.5" marker-end="url(#open)"/>
+<polyline points="640,1114 640,1152" fill="none" stroke="#1E1E1E" stroke-width="1.5" marker-end="url(#open)"/>
+<polyline points="612,1180 420.0,1180" fill="none" stroke="#1E1E1E" stroke-width="1.5" marker-end="url(#open)"/>
+<rect x="438.56" y="1159" width="162.88000000000002" height="20" fill="#FFFFFF"/>
+<text x="520" y="1172" font-size="13" font-weight="400" text-anchor="middle" fill="#1E1E1E">[not found / invalid]</text>
+<polyline points="140.0,1180 104.0,1180" fill="none" stroke="#1E1E1E" stroke-width="1.5" marker-end="url(#open)"/>
+<polyline points="640,1208 640,1272" fill="none" stroke="#1E1E1E" stroke-width="1.5" marker-end="url(#open)"/>
+<rect x="649.52" y="1233" width="60.96000000000001" height="20" fill="#FFFFFF"/>
+<text x="680" y="1246" font-size="13" font-weight="400" text-anchor="middle" fill="#1E1E1E">[valid]</text>
+<polyline points="612,1300 280,1300 280,1400" fill="none" stroke="#1E1E1E" stroke-width="1.5" marker-end="url(#open)"/>
+<rect x="390.4" y="1283" width="119.20000000000002" height="20" fill="#FFFFFF"/>
+<text x="450" y="1296" font-size="13" font-weight="400" text-anchor="middle" fill="#1E1E1E">[Single search]</text>
+<polyline points="668,1300 1000,1300 1000,1400" fill="none" stroke="#1E1E1E" stroke-width="1.5" marker-end="url(#open)"/>
+<rect x="777.68" y="1283" width="104.64000000000001" height="20" fill="#FFFFFF"/>
+<text x="830" y="1296" font-size="13" font-weight="400" text-anchor="middle" fill="#1E1E1E">[Multisearch]</text>
+<polyline points="1000,1464 1000,1502" fill="none" stroke="#1E1E1E" stroke-width="1.5" marker-end="url(#open)"/>
+<polyline points="1000,1558 1000,1620" fill="none" stroke="#1E1E1E" stroke-width="1.5" marker-end="url(#open)"/>
+<rect x="1009.88" y="1581" width="68.24000000000001" height="20" fill="#FFFFFF"/>
+<text x="1044" y="1594" font-size="13" font-weight="400" text-anchor="middle" fill="#1E1E1E">[over 5]</text>
+<polyline points="1000,1684 1000,1726" fill="none" stroke="#1E1E1E" stroke-width="1.5" marker-end="url(#open)"/>
+<polyline points="972,1530 820,1530 820,1660 668,1660" fill="none" stroke="#1E1E1E" stroke-width="1.5" marker-end="url(#open)"/>
+<rect x="831.3199999999999" y="1513" width="97.36000000000001" height="20" fill="#FFFFFF"/>
+<text x="880" y="1526" font-size="13" font-weight="400" text-anchor="middle" fill="#1E1E1E">[5 or fewer]</text>
+<polyline points="280,1464 280,1660 612,1660" fill="none" stroke="#1E1E1E" stroke-width="1.5" marker-end="url(#open)"/>
+<polyline points="640,1688 640,1730" fill="none" stroke="#1E1E1E" stroke-width="1.5" marker-end="url(#open)"/>
+<polyline points="640,1794 640,1840" fill="none" stroke="#1E1E1E" stroke-width="1.5" marker-end="url(#open)"/>
+<polyline points="640,1904 640,1945" fill="none" stroke="#1E1E1E" stroke-width="1.5" marker-end="url(#open)"/>
+</svg>

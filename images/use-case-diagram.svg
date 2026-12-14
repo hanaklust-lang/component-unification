@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1880" height="1180" viewBox="0 0 1880 1180" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">
+<defs>
+<marker id="open" viewBox="0 0 14 14" refX="13" refY="7" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><polyline points="1,1 13,7 1,13" fill="none" stroke="#1E1E1E" stroke-width="1.5"/></marker>
+<marker id="filled" viewBox="0 0 14 14" refX="13" refY="7" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><polygon points="1,1 13,7 1,13" fill="#1E1E1E"/></marker>
+<marker id="hollow" viewBox="0 0 20 20" refX="19" refY="10" markerWidth="20" markerHeight="20" markerUnits="userSpaceOnUse" orient="auto"><polygon points="1,1 19,10 1,19" fill="#FFFFFF" stroke="#1E1E1E" stroke-width="1.5"/></marker>
+</defs>
+<rect width="1880" height="1180" fill="#FFFFFF"/>
+<text x="60" y="70" font-size="28" font-weight="700" text-anchor="start" fill="#1E1E1E">Use case diagram</text>
+<text x="60" y="102" font-size="16" font-weight="400" text-anchor="start" fill="#757575">Who uses the username filter and what they can do with it</text>
+<rect x="330" y="160" width="1160" height="900" fill="none" stroke="#1E1E1E" stroke-width="1.5"/>
+<text x="350" y="192" font-size="17" font-weight="600" text-anchor="start" fill="#1E1E1E">Tipsport Community – Username filter</text>
+<ellipse cx="535" cy="292" rx="135" ry="52" fill="#FFFFFF" stroke="#1E1E1E" stroke-width="1.5"/>
+<text x="535" y="287.25" font-size="15" font-weight="400" text-anchor="middle" fill="#1E1E1E">Filter content</text>
+<text x="535" y="307.25" font-size="15" font-weight="400" text-anchor="middle" fill="#1E1E1E">by one bettor</text>
+<ellipse cx="535" cy="532" rx="135" ry="52" fill="#FFFFFF" stroke="#1E1E1E" stroke-width="1.5"/>
+<text x="535" y="527.25" font-size="15" font-weight="400" text-anchor="middle" fill="#1E1E1E">Filter content</text>
+<text x="535" y="547.25" font-size="15" font-weight="400" text-anchor="middle" fill="#1E1E1E">by up to 5 bettors</text>
+<ellipse cx="535" cy="852" rx="135" ry="52" fill="#FFFFFF" stroke="#1E1E1E" stroke-width="1.5"/>
+<text x="535" y="847.25" font-size="15" font-weight="400" text-anchor="middle" fill="#1E1E1E">Remove a</text>
+<text x="535" y="867.25" font-size="15" font-weight="400" text-anchor="middle" fill="#1E1E1E">selected bettor</text>
+<ellipse cx="925" cy="532" rx="135" ry="52" fill="#FFFFFF" stroke="#1E1E1E" stroke-width="1.5"/>
+<text x="925" y="527.25" font-size="15" font-weight="400" text-anchor="middle" fill="#1E1E1E">Find bettor</text>
+<text x="925" y="547.25" font-size="15" font-weight="400" text-anchor="middle" fill="#1E1E1E">by username</text>
+<ellipse cx="1065" cy="242" rx="135" ry="52" fill="#FFFFFF" stroke="#1E1E1E" stroke-width="1.5"/>
+<text x="1065" y="247.25" font-size="15" font-weight="400" text-anchor="middle" fill="#1E1E1E">View search history</text>
+<ellipse cx="1305" cy="382" rx="135" ry="52" fill="#FFFFFF" stroke="#1E1E1E" stroke-width="1.5"/>
+<text x="1305" y="377.25" font-size="15" font-weight="400" text-anchor="middle" fill="#1E1E1E">Get autocomplete</text>
+<text x="1305" y="397.25" font-size="15" font-weight="400" text-anchor="middle" fill="#1E1E1E">suggestions</text>
+<ellipse cx="1265" cy="872" rx="135" ry="52" fill="#FFFFFF" stroke="#1E1E1E" stroke-width="1.5"/>
+<text x="1265" y="867.25" font-size="15" font-weight="400" text-anchor="middle" fill="#1E1E1E">Show error or</text>
+<text x="1265" y="887.25" font-size="15" font-weight="400" text-anchor="middle" fill="#1E1E1E">empty state</text>
+<g fill="none" stroke="#1E1E1E" stroke-width="2" stroke-linecap="round">
+<circle cx="160" cy="312" r="10"/>
+<line x1="160" y1="322" x2="160" y2="360"/>
+<line x1="140" y1="338" x2="180" y2="338"/>
+<line x1="160" y1="360" x2="143" y2="395"/>
+<line x1="160" y1="360" x2="177" y2="395"/></g>
+<text x="160" y="422" font-size="15" font-weight="500" text-anchor="middle" fill="#1E1E1E">Visitor</text>
+<g fill="none" stroke="#1E1E1E" stroke-width="2" stroke-linecap="round">
+<circle cx="160" cy="712" r="10"/>
+<line x1="160" y1="722" x2="160" y2="760"/>
+<line x1="140" y1="738" x2="180" y2="738"/>
+<line x1="160" y1="760" x2="143" y2="795"/>
+<line x1="160" y1="760" x2="177" y2="795"/></g>
+<text x="160" y="822" font-size="15" font-weight="500" text-anchor="middle" fill="#1E1E1E">Logged-in bettor</text>
+<g fill="none" stroke="#1E1E1E" stroke-width="2" stroke-linecap="round">
+<circle cx="1700" cy="162" r="10"/>
+<line x1="1700" y1="172" x2="1700" y2="210"/>
+<line x1="1680" y1="188" x2="1720" y2="188"/>
+<line x1="1700" y1="210" x2="1683" y2="245"/>
+<line x1="1700" y1="210" x2="1717" y2="245"/></g>
+<text x="1700" y="272" font-size="15" font-weight="500" text-anchor="middle" fill="#1E1E1E">«system»</text>
+<text x="1700" y="291" font-size="15" font-weight="500" text-anchor="middle" fill="#1E1E1E">User profile</text>
+<g fill="none" stroke="#1E1E1E" stroke-width="2" stroke-linecap="round">
+<circle cx="1700" cy="492" r="10"/>
+<line x1="1700" y1="502" x2="1700" y2="540"/>
+<line x1="1680" y1="518" x2="1720" y2="518"/>
+<line x1="1700" y1="540" x2="1683" y2="575"/>
+<line x1="1700" y1="540" x2="1717" y2="575"/></g>
+<text x="1700" y="602" font-size="15" font-weight="500" text-anchor="middle" fill="#1E1E1E">«system»</text>
+<text x="1700" y="621" font-size="15" font-weight="500" text-anchor="middle" fill="#1E1E1E">Section data source</text>
+<line x1="188.0" y1="340.0" x2="407.8" y2="309.4" stroke="#1E1E1E" stroke-width="1.5"/>
+<line x1="188.0" y1="340.0" x2="457.4" y2="489.4" stroke="#1E1E1E" stroke-width="1.5"/>
+<line x1="1059.9" y1="533.4" x2="1672.0" y2="540.0" stroke="#1E1E1E" stroke-width="1.5"/>
+<line x1="1198.8" y1="234.9" x2="1672.0" y2="210.0" stroke="#1E1E1E" stroke-width="1.5"/>
+<line x1="160" y1="696" x2="160" y2="448" stroke="#1E1E1E" stroke-width="1.5" marker-end="url(#hollow)"/>
+<line x1="606.6" y1="336.1" x2="853.4" y2="487.9" stroke="#1E1E1E" stroke-width="1.5" stroke-dasharray="8 6" marker-end="url(#open)"/>
+<rect x="692.24" y="403.0" width="75.52000000000001" height="20" fill="#FFFFFF"/>
+<text x="730.0" y="416.0" font-size="13" font-weight="400" text-anchor="middle" fill="#1E1E1E">«include»</text>
+<line x1="670.0" y1="532.0" x2="790.0" y2="532.0" stroke="#1E1E1E" stroke-width="1.5" stroke-dasharray="8 6" marker-end="url(#open)"/>
+<rect x="692.24" y="523.0" width="75.52000000000001" height="20" fill="#FFFFFF"/>
+<text x="730.0" y="536.0" font-size="13" font-weight="400" text-anchor="middle" fill="#1E1E1E">«include»</text>
+<line x1="1040.3" y1="293.1" x2="949.7" y2="480.9" stroke="#1E1E1E" stroke-width="1.5" stroke-dasharray="8 6" marker-end="url(#open)"/>
+<rect x="917.2" y="378.0" width="155.60000000000002" height="20" fill="#FFFFFF"/>
+<text x="995.0" y="391.0" font-size="13" font-weight="400" text-anchor="middle" fill="#1E1E1E">«extend» [logged in]</text>
+<line x1="1210.7" y1="419.2" x2="1019.3" y2="494.8" stroke="#1E1E1E" stroke-width="1.5" stroke-dasharray="8 6" marker-end="url(#open)"/>
+<rect x="1030.8" y="470.0" width="228.40000000000003" height="20" fill="#FFFFFF"/>
+<text x="1145.0" y="483.0" font-size="13" font-weight="400" text-anchor="middle" fill="#1E1E1E">«extend» [logged in, 3+ chars]</text>
+<line x1="1216.5" y1="823.5" x2="973.5" y2="580.5" stroke="#1E1E1E" stroke-width="1.5" stroke-dasharray="8 6" marker-end="url(#open)"/>
+<rect x="933.48" y="693.0" width="323.04" height="20" fill="#FFFFFF"/>
+<text x="1095.0" y="706.0" font-size="13" font-weight="400" text-anchor="middle" fill="#1E1E1E">«extend» [not found / invalid / over limit]</text>
+<line x1="535.0" y1="800.0" x2="535.0" y2="584.0" stroke="#1E1E1E" stroke-width="1.5" stroke-dasharray="8 6" marker-end="url(#open)"/>
+<rect x="500.88" y="683.0" width="68.24000000000001" height="20" fill="#FFFFFF"/>
+<text x="535.0" y="696.0" font-size="13" font-weight="400" text-anchor="middle" fill="#1E1E1E">«extend»</text>
+<path d="M40 930 H294 L310 946 V1130 H40 Z" fill="#FFF9DB" stroke="#1E1E1E" stroke-width="1.2"/>
+<path d="M294 930 V946 H310" fill="none" stroke="#1E1E1E" stroke-width="1.2"/>
+<text x="56" y="960" font-size="13" font-weight="400" text-anchor="start" fill="#1E1E1E">A logged-in bettor inherits</text>
+<text x="56" y="979" font-size="13" font-weight="400" text-anchor="start" fill="#1E1E1E">all Visitor use cases.</text>
+<text x="56" y="998" font-size="13" font-weight="400" text-anchor="start" fill="#1E1E1E"></text>
+<text x="56" y="1017" font-size="13" font-weight="400" text-anchor="start" fill="#1E1E1E">Visitors must type the exact</text>
+<text x="56" y="1036" font-size="13" font-weight="400" text-anchor="start" fill="#1E1E1E">username – no autocomplete</text>
+<text x="56" y="1055" font-size="13" font-weight="400" text-anchor="start" fill="#1E1E1E">of other users, so nobody</text>
+<text x="56" y="1074" font-size="13" font-weight="400" text-anchor="start" fill="#1E1E1E">can be tracked without</text>
+<text x="56" y="1093" font-size="13" font-weight="400" text-anchor="start" fill="#1E1E1E">being known.</text>
+</svg>

@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1660" height="1400" viewBox="0 0 1660 1400" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">
+<defs>
+<marker id="open" viewBox="0 0 14 14" refX="13" refY="7" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><polyline points="1,1 13,7 1,13" fill="none" stroke="#1E1E1E" stroke-width="1.5"/></marker>
+<marker id="filled" viewBox="0 0 14 14" refX="13" refY="7" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><polygon points="1,1 13,7 1,13" fill="#1E1E1E"/></marker>
+<marker id="hollow" viewBox="0 0 20 20" refX="19" refY="10" markerWidth="20" markerHeight="20" markerUnits="userSpaceOnUse" orient="auto"><polygon points="1,1 19,10 1,19" fill="#FFFFFF" stroke="#1E1E1E" stroke-width="1.5"/></marker>
+</defs>
+<rect width="1660" height="1400" fill="#FFFFFF"/>
+<text x="60" y="70" font-size="28" font-weight="700" text-anchor="start" fill="#1E1E1E">Sequence diagram</text>
+<text x="60" y="102" font-size="16" font-weight="400" text-anchor="start" fill="#757575">One shared component, connected to the data source of the section where it is placed</text>
+<g fill="none" stroke="#1E1E1E" stroke-width="2" stroke-linecap="round">
+<circle cx="150" cy="152" r="10"/>
+<line x1="150" y1="162" x2="150" y2="200"/>
+<line x1="130" y1="178" x2="170" y2="178"/>
+<line x1="150" y1="200" x2="133" y2="235"/>
+<line x1="150" y1="200" x2="167" y2="235"/></g>
+<text x="150" y="262" font-size="15" font-weight="500" text-anchor="middle" fill="#1E1E1E">Bettor</text>
+<rect x="360" y="170" width="240" height="60" fill="#FFFFFF" stroke="#1E1E1E" stroke-width="1.5"/>
+<text x="480" y="206" font-size="16" font-weight="600" text-anchor="middle" fill="#1E1E1E">:UsernameFilter</text>
+<rect x="680" y="170" width="240" height="60" fill="#FFFFFF" stroke="#1E1E1E" stroke-width="1.5"/>
+<text x="800" y="206" font-size="16" font-weight="600" text-anchor="middle" fill="#1E1E1E">:UserProfile</text>
+<rect x="1000" y="170" width="240" height="60" fill="#FFFFFF" stroke="#1E1E1E" stroke-width="1.5"/>
+<text x="1120" y="206" font-size="16" font-weight="600" text-anchor="middle" fill="#1E1E1E">:TiketArenaPage</text>
+<rect x="1320" y="170" width="240" height="60" fill="#FFFFFF" stroke="#1E1E1E" stroke-width="1.5"/>
+<text x="1440" y="206" font-size="16" font-weight="600" text-anchor="middle" fill="#1E1E1E">:SectionDataSource</text>
+<line x1="150" y1="282" x2="150" y2="1180" stroke="#1E1E1E" stroke-width="1.5" stroke-dasharray="8 6"/>
+<line x1="480" y1="230" x2="480" y2="1180" stroke="#1E1E1E" stroke-width="1.5" stroke-dasharray="8 6"/>
+<line x1="800" y1="230" x2="800" y2="1180" stroke="#1E1E1E" stroke-width="1.5" stroke-dasharray="8 6"/>
+<line x1="1120" y1="230" x2="1120" y2="1180" stroke="#1E1E1E" stroke-width="1.5" stroke-dasharray="8 6"/>
+<line x1="1440" y1="230" x2="1440" y2="1180" stroke="#1E1E1E" stroke-width="1.5" stroke-dasharray="8 6"/>
+<rect x="90" y="330" width="1490" height="120" fill="none" stroke="#1E1E1E" stroke-width="1.5"/>
+<path d="M90 330 H154 V348 L144 358 H90 Z" fill="#FFFFFF" stroke="#1E1E1E" stroke-width="1.5"/>
+<text x="100" y="349" font-size="14" font-weight="700" text-anchor="start" fill="#1E1E1E">opt</text>
+<text x="166" y="349" font-size="13" font-weight="400" text-anchor="start" fill="#1E1E1E" font-style="italic">[logged in]</text>
+<rect x="90" y="530" width="1490" height="250" fill="none" stroke="#1E1E1E" stroke-width="1.5"/>
+<path d="M90 530 H154 V548 L144 558 H90 Z" fill="#FFFFFF" stroke="#1E1E1E" stroke-width="1.5"/>
+<text x="100" y="549" font-size="14" font-weight="700" text-anchor="start" fill="#1E1E1E">alt</text>
+<text x="166" y="549" font-size="13" font-weight="400" text-anchor="start" fill="#1E1E1E" font-style="italic">[logged in and 3+ characters]</text>
+<line x1="90" y1="660" x2="1580" y2="660" stroke="#1E1E1E" stroke-width="1.5" stroke-dasharray="8 6"/>
+<text x="166" y="682" font-size="13" font-weight="400" text-anchor="start" fill="#1E1E1E" font-style="italic">[logged out]</text>
+<rect x="473" y="290" width="14" height="720" fill="#FFFFFF" stroke="#1E1E1E" stroke-width="1.5"/>
+<rect x="793" y="368" width="14" height="64" fill="#FFFFFF" stroke="#1E1E1E" stroke-width="1.5"/>
+<rect x="1433" y="568" width="14" height="64" fill="#FFFFFF" stroke="#1E1E1E" stroke-width="1.5"/>
+<rect x="1433" y="698" width="14" height="64" fill="#FFFFFF" stroke="#1E1E1E" stroke-width="1.5"/>
+<rect x="1113" y="880" width="14" height="190" fill="#FFFFFF" stroke="#1E1E1E" stroke-width="1.5"/>
+<rect x="1433" y="938" width="14" height="64" fill="#FFFFFF" stroke="#1E1E1E" stroke-width="1.5"/>
+<line x1="150" y1="300" x2="473" y2="300" stroke="#1E1E1E" stroke-width="1.5" marker-end="url(#filled)"/>
+<text x="168" y="290" font-size="13" font-weight="500" text-anchor="start" fill="#1E1E1E">1: tapFilter()</text>
+<line x1="487" y1="380" x2="793" y2="380" stroke="#1E1E1E" stroke-width="1.5" marker-end="url(#filled)"/>
+<text x="505" y="370" font-size="13" font-weight="500" text-anchor="start" fill="#1E1E1E">2: getSearchHistory(userId)</text>
+<line x1="793" y1="420" x2="487" y2="420" stroke="#1E1E1E" stroke-width="1.5" stroke-dasharray="8 6" marker-end="url(#open)"/>
+<text x="775" y="410" font-size="13" font-weight="400" text-anchor="end" fill="#757575">history (max 10, own nick first)</text>
+<line x1="150" y1="500" x2="473" y2="500" stroke="#1E1E1E" stroke-width="1.5" marker-end="url(#filled)"/>
+<text x="168" y="490" font-size="13" font-weight="500" text-anchor="start" fill="#1E1E1E">3: typeUsername(text)</text>
+<line x1="487" y1="580" x2="1433" y2="580" stroke="#1E1E1E" stroke-width="1.5" marker-end="url(#filled)"/>
+<text x="505" y="570" font-size="13" font-weight="500" text-anchor="start" fill="#1E1E1E">4: findUsers(prefix)</text>
+<line x1="1433" y1="620" x2="487" y2="620" stroke="#1E1E1E" stroke-width="1.5" stroke-dasharray="8 6" marker-end="url(#open)"/>
+<text x="1415" y="610" font-size="13" font-weight="400" text-anchor="end" fill="#757575">10 suggestions</text>
+<line x1="487" y1="710" x2="1433" y2="710" stroke="#1E1E1E" stroke-width="1.5" marker-end="url(#filled)"/>
+<text x="505" y="700" font-size="13" font-weight="500" text-anchor="start" fill="#1E1E1E">5: findUserExact(username)</text>
+<line x1="1433" y1="750" x2="487" y2="750" stroke="#1E1E1E" stroke-width="1.5" stroke-dasharray="8 6" marker-end="url(#open)"/>
+<text x="1415" y="740" font-size="13" font-weight="400" text-anchor="end" fill="#757575">bettor | not found</text>
+<line x1="150" y1="840" x2="473" y2="840" stroke="#1E1E1E" stroke-width="1.5" marker-end="url(#filled)"/>
+<text x="168" y="830" font-size="13" font-weight="500" text-anchor="start" fill="#1E1E1E">6: selectBettor(username)</text>
+<line x1="487" y1="900" x2="1113" y2="900" stroke="#1E1E1E" stroke-width="1.5" marker-end="url(#filled)"/>
+<text x="505" y="890" font-size="13" font-weight="500" text-anchor="start" fill="#1E1E1E">7: applyFilter(usernames 1..5)</text>
+<line x1="1127" y1="950" x2="1433" y2="950" stroke="#1E1E1E" stroke-width="1.5" marker-end="url(#filled)"/>
+<text x="1145" y="940" font-size="13" font-weight="500" text-anchor="start" fill="#1E1E1E">8: getContent(usernames)</text>
+<line x1="1433" y1="990" x2="1127" y2="990" stroke="#1E1E1E" stroke-width="1.5" stroke-dasharray="8 6" marker-end="url(#open)"/>
+<text x="1415" y="980" font-size="13" font-weight="400" text-anchor="end" fill="#757575">filtered content</text>
+<line x1="1113" y1="1060" x2="150" y2="1060" stroke="#1E1E1E" stroke-width="1.5" stroke-dasharray="8 6" marker-end="url(#open)"/>
+<text x="1095" y="1050" font-size="13" font-weight="400" text-anchor="end" fill="#757575">results + active chip "name + N others"</text>
+<path d="M940 1220 H1564 L1580 1236 V1340 H940 Z" fill="#FFF9DB" stroke="#1E1E1E" stroke-width="1.2"/>
+<path d="M1564 1220 V1236 H1580" fill="none" stroke="#1E1E1E" stroke-width="1.2"/>
+<text x="956" y="1250" font-size="13" font-weight="400" text-anchor="start" fill="#1E1E1E">:TiketArenaPage stands for any placement – Analýzy, Blogy, Nápady, Forum,</text>
+<text x="956" y="1269" font-size="13" font-weight="400" text-anchor="start" fill="#1E1E1E">bettor search, competitions or Survivor. Each placement connects the same</text>
+<text x="956" y="1288" font-size="13" font-weight="400" text-anchor="start" fill="#1E1E1E">component to its own data source. Search history is stored centrally in</text>
+<text x="956" y="1307" font-size="13" font-weight="400" text-anchor="start" fill="#1E1E1E">the user profile.</text>
+</svg>
