@@ -19,7 +19,7 @@
 <rect x="680" y="170" width="240" height="60" fill="#FFFFFF" stroke="#1E1E1E" stroke-width="1.5"/>
 <text x="800" y="206" font-size="16" font-weight="600" text-anchor="middle" fill="#1E1E1E">:UserProfile</text>
 <rect x="1000" y="170" width="240" height="60" fill="#FFFFFF" stroke="#1E1E1E" stroke-width="1.5"/>
-<text x="1120" y="206" font-size="16" font-weight="600" text-anchor="middle" fill="#1E1E1E">:TiketArenaPage</text>
+<text x="1120" y="206" font-size="16" font-weight="600" text-anchor="middle" fill="#1E1E1E">:TicketFeedPage</text>
 <rect x="1320" y="170" width="240" height="60" fill="#FFFFFF" stroke="#1E1E1E" stroke-width="1.5"/>
 <text x="1440" y="206" font-size="16" font-weight="600" text-anchor="middle" fill="#1E1E1E">:SectionDataSource</text>
 <line x1="150" y1="282" x2="150" y2="1180" stroke="#1E1E1E" stroke-width="1.5" stroke-dasharray="8 6"/>
@@ -71,8 +71,8 @@
 <text x="1095" y="1050" font-size="13" font-weight="400" text-anchor="end" fill="#757575">results + active chip "name + N others"</text>
 <path d="M940 1220 H1564 L1580 1236 V1340 H940 Z" fill="#FFF9DB" stroke="#1E1E1E" stroke-width="1.2"/>
 <path d="M1564 1220 V1236 H1580" fill="none" stroke="#1E1E1E" stroke-width="1.2"/>
-<text x="956" y="1250" font-size="13" font-weight="400" text-anchor="start" fill="#1E1E1E">:TiketArenaPage stands for any placement – Analýzy, Blogy, Nápady, Forum,</text>
-<text x="956" y="1269" font-size="13" font-weight="400" text-anchor="start" fill="#1E1E1E">bettor search, competitions or Survivor. Each placement connects the same</text>
+<text x="956" y="1250" font-size="13" font-weight="400" text-anchor="start" fill="#1E1E1E">:TicketFeedPage stands for any placement – Analyses, Blogs, Ideas, Forum,</text>
+<text x="956" y="1269" font-size="13" font-weight="400" text-anchor="start" fill="#1E1E1E">bettor search, competitions or the survivor game. Each placement connects the same</text>
 <text x="956" y="1288" font-size="13" font-weight="400" text-anchor="start" fill="#1E1E1E">component to its own data source. Search history is stored centrally in</text>
 <text x="956" y="1307" font-size="13" font-weight="400" text-anchor="start" fill="#1E1E1E">the user profile.</text>
 </svg>

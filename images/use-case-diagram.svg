@@ -8,7 +8,7 @@
 <text x="60" y="70" font-size="28" font-weight="700" text-anchor="start" fill="#1E1E1E">Use case diagram</text>
 <text x="60" y="102" font-size="16" font-weight="400" text-anchor="start" fill="#757575">Who uses the username filter and what they can do with it</text>
 <rect x="330" y="160" width="1160" height="900" fill="none" stroke="#1E1E1E" stroke-width="1.5"/>
-<text x="350" y="192" font-size="17" font-weight="600" text-anchor="start" fill="#1E1E1E">Tipsport Community – Username filter</text>
+<text x="350" y="192" font-size="17" font-weight="600" text-anchor="start" fill="#1E1E1E">Community – Username filter</text>
 <ellipse cx="535" cy="292" rx="135" ry="52" fill="#FFFFFF" stroke="#1E1E1E" stroke-width="1.5"/>
 <text x="535" y="287.25" font-size="15" font-weight="400" text-anchor="middle" fill="#1E1E1E">Filter content</text>
 <text x="535" y="307.25" font-size="15" font-weight="400" text-anchor="middle" fill="#1E1E1E">by one bettor</text>
